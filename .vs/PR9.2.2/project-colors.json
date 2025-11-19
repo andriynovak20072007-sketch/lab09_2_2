@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "13f0ae4a-2e39-4fc6-986d-3c5924f24db1": {
+      "ProjectGuid": "13f0ae4a-2e39-4fc6-986d-3c5924f24db1",
+      "DisplayName": "PR9.2.2",
+      "ColorIndex": 0
+    },
+    "9ff322ba-69e3-4e1f-a14d-e7a2ffb22dbd": {
+      "ProjectGuid": "9ff322ba-69e3-4e1f-a14d-e7a2ffb22dbd",
+      "DisplayName": "Solution Items",
+      "ColorIndex": 1
+    }
+  },
+  "NextColorIndex": 2
+}
